@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="static/reset.css">
+  <link rel="stylesheet" href="static/base.css">
+  <link rel="stylesheet" href="static/index.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <title>Nelson | UI/UX 設計師 & 前端工程師</title>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <h1>
+          <a href="index.html" class="logo">
+            <img src="images/device-pc.svg" alt="Nelson Logo">
+          </a>
+        </h1>
+        <nav class="nav" id="nav">
+          <ul>
+            <li><a href="#">服務項目</a></li>
+            <li><a href="#">專案作品</a></li>
+            <li><a href="#">部落格</a></li>
+            <li><a href="#">與我聯絡</a></li>
+          </ul>
+        </nav>
+        <button class="nav-toggle" id="nav-toggle" aria-label="開啟選單" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <!-- 裝飾 -->
+      <img src="images/index_decora_1.png" alt="" class="hero-decora hero-decora-1" aria-hidden="true">
+      <img src="images/index_decora_2.png" alt="" class="hero-decora hero-decora-2" aria-hidden="true">
+      <img src="images/index_decora_3.png" alt="" class="hero-decora hero-decora-3" aria-hidden="true">
+      <img src="images/index_decora_4.png" alt="" class="hero-decora hero-decora-4" aria-hidden="true">
+      <img src="images/index_decora_5.png" alt="" class="hero-decora hero-decora-5" aria-hidden="true">
+      <img src="images/index_decora_3.png" alt="" class="hero-decora hero-decora-6" aria-hidden="true">
+      <div class="container">
+        <div class="hero-inner">
+          <!-- 左：文字 -->
+          <div class="hero-content">
+            <div class="hero-top">
+              <h2 class="hero-title">Hello<br>I'm Nelson</h2>
+              <div class="hero-text">
+                <p>我是一個擁有 10 年經驗的 UIUX 設計師 和 前端工程師</p>
+                <p>喜歡把美學和程式結合，打造一個又一個精美的網頁設計！</p>
+              </div>
+            </div>
+            <div class="hero-btns">
+              <a href="#contact" class="btn btn-primary">與我聯絡</a>
+              <a href="#" class="btn btn-outline">我的履歷</a>
+            </div>
+          </div>
+          <!-- 右：照片 -->
+          <div class="hero-image">
+            <img src="images/index_person.png" alt="Nelson 個人照片">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Services ===== -->
+    <section class="home-services">
+      <div class="container px-80">
+        <div class="sec-titles">
+          <span class="sec-tag sec-tag--light">服務項目</span>
+          <h2 class="sec-en sec-en--light">SERVICES</h2>
+        </div>
+        <div class="services-grid">
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-label">
+                <span class="service-en">GRAPHIC</span>
+                <h3 class="service-zh">平面設計</h3>
+              </div>
+              <span class="material-symbols-outlined">format_color_fill</span>
+            </div>
+            <div class="service-bottom">
+              <p class="service-desc">從品牌識別到視覺傳達，用專業設計精準傳遞核心價值</p>
+              <button class="service-arrow" aria-label="了解平面設計">
+                <span class="material-symbols-outlined">arrow_outward</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-label">
+                <span class="service-en">WEBSITE</span>
+                <h3 class="service-zh">網頁設計</h3>
+              </div>
+              <span class="material-symbols-outlined">screenshot_monitor</span>
+            </div>
+            <div class="service-bottom">
+              <p class="service-desc">美感易用並重，以 Figma 打造符合直覺的數位體驗</p>
+              <button class="service-arrow" aria-label="了解網頁設計">
+                <span class="material-symbols-outlined">arrow_outward</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-label">
+                <span class="service-en">FRONTEND</span>
+                <h3 class="service-zh">前端切版</h3>
+              </div>
+              <span class="material-symbols-outlined">web</span>
+            </div>
+            <div class="service-bottom">
+              <p class="service-desc">精準轉譯設計稿細節，建構流暢穩定 RWD 響應式網頁</p>
+              <button class="service-arrow" aria-label="了解前端切版">
+                <span class="material-symbols-outlined">arrow_outward</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-label">
+                <span class="service-en">BACKEND</span>
+                <h3 class="service-zh">後端開發</h3>
+              </div>
+              <span class="material-symbols-outlined">data_table</span>
+            </div>
+            <div class="service-bottom">
+              <p class="service-desc">佈署穩定系統架構，串接 API 並確保數據處理安全</p>
+              <button class="service-arrow" aria-label="了解後端開發">
+                <span class="material-symbols-outlined">arrow_outward</span>
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="home-projects">
+      <div class="container px-80">
+        <div class="sec-titles align-items-center">
+          <span class="sec-tag">專案作品</span>
+          <h2 class="sec-en">PROJECTS</h2>
+        </div>
+        <div class="projects-list">
+          <article class="project-card" style="background-image: url('images/project_1.png');">
+            <div class="project-text align-items-center">
+              <p class="project-date">Oct 16, 2025</p>
+              <span class="tag">品牌識別．網頁設計</span>
+              <h2>品牌視覺與電商整合，多肉植物品牌電商建置</h2>
+              <p>從品牌識別設計到 RWD 網站開發，打造療癒系植物生活品牌的完整數位體驗</p>
+              <a href="#" class="btn btn-primary">前往專案</a>
+            </div>
+          </article>
+
+          <article class="project-card" style="background-image: url('images/project_2.png');">
+            <div class="project-text align-items-center">
+              <p class="project-date">Oct 16, 2025</p>
+              <span class="tag">UI/UX．App 設計</span>
+              <h2>數位產品 UI/UX 設計，個人化財務視覺化軟體</h2>
+              <p>運用數據視覺化邏輯，將複雜的財務數據轉化為直觀易懂的互動介面</p>
+              <a href="#" class="btn btn-primary">前往專案</a>
+            </div>
+          </article>
+
+          <article class="project-card" style="background-image: url('images/project_3.png');">
+            <div class="project-text align-items-center">
+              <p class="project-date">Oct 16, 2025</p>
+              <span class="tag">品牌識別．包裝設計</span>
+              <h2>品牌識別與包裝設計，法式甜點品牌視覺重塑</h2>
+              <p>以溫暖、輕盈的視覺語言，精準定位高質感甜點市場的品牌形象</p>
+              <a href="#" class="btn btn-primary">前往專案</a>
+            </div>
+          </article>
+
+        </div>
+        <div class="projects-more">
+          <a href="#" class="btn btn-primary">探索更多</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Blogs ===== -->
+    <section class="home-blogs">
+      <div class="container px-80">
+        <div class="sec-head">
+          <div class="sec-titles">
+            <span class="sec-tag">部落格</span>
+            <h2 class="sec-en">BLOGS</h2>
+          </div>
+          <a href="#" class="btn btn-outline">探索更多</a>
+        </div>
+
+        <div class="blogs-grid">
+
+          <article class="blog-card">
+            <div class="blog-thumb">
+              <img src="images/blog_1.png" alt="Figma 與 Storybook">
+            </div>
+            <div class="blog-body">
+              <span class="tag">UI/UX．前端設計．設計規範</span>
+              <h3>10年職人手記：如何運用 Figma 與 Storybook 打造設計開發協作流程</h3>
+              <div class="blog-meta">
+                <time>2025.03.15</time>
+                <div class="share gap-12">
+                  <div class="d-flex align-items-center">
+                    <span class="material-symbols-outlined">visibility</span>
+                    <span>110 views</span>
+                  </div>
+                  <div class="d-flex align-items-center">
+                    <span class="material-symbols-outlined">share</span>
+                    <span>110 shares</span>
+                  </div>                    
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-thumb">
+              <img src="images/blog_2.png" alt="植感生活品牌">
+            </div>
+            <div class="blog-body">
+              <span class="tag">品牌設計．平面設計．UI/UX</span>
+              <h3>從平面識別到數位體驗：以「植感生活」為例，探討跨媒介品牌一致性</h3>
+              <div class="blog-meta">
+                <time>2025.03.15</time>
+                <div class="share gap-12">
+                  <div class="d-flex align-items-center">
+                    <span class="material-symbols-outlined">visibility</span>
+                    <span>110 views</span>
+                  </div>
+                  <div class="d-flex align-items-center">
+                    <span class="material-symbols-outlined">share</span>
+                    <span>110 shares</span>
+                  </div>                    
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-thumb">
+              <img src="images/blog_3.png" alt="金融 App 設計">
+            </div>
+            <div class="blog-body">
+              <span class="tag">前端趨勢．後端應用．AI 趨勢應用</span>
+              <h3>揭開金融 App 的設計密碼：如何優化 Open Bank API 的複雜數據呈現與後端串接安全性</h3>
+              <div class="blog-meta">
+                <time>2025.03.15</time>
+                <div class="share gap-12">
+                  <div class="d-flex align-items-center">
+                    <span class="material-symbols-outlined">visibility</span>
+                    <span>110 views</span>
+                  </div>
+                  <div class="d-flex align-items-center">
+                    <span class="material-symbols-outlined">share</span>
+                    <span>110 shares</span>
+                  </div>                    
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Subscription ===== -->
+    <section class="subscription"  style="background-image: url('images/subscription_bg.png');">
+      <div class="container">
+        <div class="subscription-inner">
+          <div class="subscription-image">
+            <img src="images/subscription.png" alt="設計電子報">
+          </div>
+          <div class="subscription-content">
+            <div class="sec-titles">
+              <span class="sec-tag sec-tag--light">電子報訂閱</span>
+              <h2 class="sec-en sec-en--light">SUBSCRIPTION</h2>
+            </div>
+            <p class="subscription-desc">
+              你也在追求設計美感與技術落地的完美平衡嗎？作為資深設計師兼工程師，我深知跨領域協作的痛點。訂閱電子報，我將分享如何利用 AI 工具提升產能！
+            </p>
+            <form class="subscription-form" onsubmit="return false;">
+              <input type="email" placeholder="電子信箱" aria-label="Email 地址">
+              <button type="submit" class="btn btn-primary--light">送出</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Contact ===== -->
+  <footer class="contact-sec" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-info">
+          <div class="sec-titles">
+            <span class="sec-tag sec-tag--light">與我聯絡</span>
+            <h2 class="sec-en sec-en--light">CONTACT</h2>
+          </div>
+          <p class="contact-info-text">
+            若有數位產品設計和開發相關問題，<br>
+            歡迎填寫表單 或 直接與我聯絡！
+          </p>
+          <div class="social-links" aria-label="社群媒體連結">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+          <div class="contact-email">
+            <span class="material-symbols-outlined">drafts</span>
+            <a href="mailto:service@hexschool.com" aria-label="寄送電子郵件">service@hexschool.com</a>
+          </div>
+        </div>
+
+        <form class="contact-form" onsubmit="return false;">
+          <div class="form-row">
+            <input type="text" id="name" placeholder="姓名">
+            <input type="email" id="email" placeholder="Email">
+          </div>
+          <input type="text" id="subject" placeholder="主旨">
+          <textarea id="message" rows="4" placeholder="留言內容"></textarea>
+          <button type="submit" class="btn-submit">送出</button>
+        </form>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 漢堡選單
+    const toggle = document.getElementById('nav-toggle');
+    const nav = document.getElementById('nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('active');
+      toggle.classList.toggle('active');
+      toggle.setAttribute('aria-expanded', open);
+    });
+    nav.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        nav.classList.remove('active');
+        toggle.classList.remove('active');
+        toggle.setAttribute('aria-expanded', false);
+      });
+    });
+  </script>
+
+</body>
+</html>
